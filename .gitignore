@@ -44,3 +44,9 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 /android/build/
+# Widget Preview related
+.widget_preview/
+
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
