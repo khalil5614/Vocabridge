@@ -1,4 +1,4 @@
-package com.ibdasys.voca_bridge;
+package com.ibdasys.vocabridge;
 
 import io.flutter.embedding.android.FlutterActivity;
 
